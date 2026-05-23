@@ -1,0 +1,133 @@
+/* =========================
+   BOOKING CREATE PAGE
+========================= */
+
+.main {
+    margin-left: 240px;
+    padding: 20px;
+
+    /* ADD THESE */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+/* BODY */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #151515;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    border-right: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.sidebar h2 {
+    color: gold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #ccc;
+    padding: 12px;
+    text-decoration: none;
+    margin-bottom: 5px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: gold;
+    color: #000;
+}
+
+/* MAIN LAYOUT */
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* BOOKING BOX */
+.booking-box {
+    background: #151515;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    max-width: 600px;
+}
+
+/* TITLE */
+.booking-box h2 {
+    color: gold;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+.booking-box p {
+    color: #ccc;
+    margin: 5px 0;
+}
+
+/* INPUTS */
+.booking-box input[type="date"],
+.booking-box input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+/* LABELS */
+.booking-box label {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* TOTAL */
+.total-box {
+    font-size: 18px;
+    color: gold;
+    margin: 15px 0;
+}
+
+/* BUTTON */
+.btn-book {
+    background: gold;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+    transition: 0.2s;
+}
+
+.btn-book:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+}
+
+/* BACK LINK */
+.back-link {
+    color: gold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}

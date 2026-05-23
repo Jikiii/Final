@@ -1,0 +1,135 @@
+
+
+/* =======================
+   GLOBAL
+======================= */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+/* =======================
+   SIDEBAR (FROM dashboard.css)
+======================= */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #151515;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    border-right: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.sidebar h2 {
+    color: gold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #ccc;
+    padding: 12px;
+    text-decoration: none;
+    margin-bottom: 5px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: gold;
+    color: #000;
+}
+
+/* =======================
+   MAIN LAYOUT
+======================= */
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* =======================
+   TOPBAR
+======================= */
+.topbar {
+    background: #151515;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+
+/* =========================
+   CARS PAGE ONLY CSS
+========================= */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #151515;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+/* CAR GRID */
+.car-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* CAR CARD */
+.car-card {
+    background: #151515;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    border-radius: 12px;
+    padding: 15px;
+    width: 230px;
+    transition: 0.2s;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    border-color: gold;
+}
+
+/* STATUS */
+.available {
+    color: lightgreen;
+    font-weight: bold;
+}
+
+.unavailable {
+    color: red;
+    font-weight: bold;
+}
+
+/* BUTTON (BOOK NOW) */
+.btn-book {
+    background: gold;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: black;
+    transition: 0.2s;
+}
+
+.btn-book:hover {
+    background: #e6c200;
+    transform: scale(1.05);
+}

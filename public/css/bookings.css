@@ -1,0 +1,105 @@
+/* =======================
+   BOOKINGS PAGE CSS
+======================= */
+
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: #151515;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    border-right: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.sidebar h2 {
+    color: gold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: #ccc;
+    padding: 12px;
+    text-decoration: none;
+    margin-bottom: 5px;
+    border-radius: 6px;
+}
+
+.sidebar a:hover {
+    background: gold;
+    color: #000;
+}
+
+/* MAIN */
+.main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* TOPBAR */
+.topbar {
+    background: #151515;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+}
+
+/* BOOKING CARDS */
+.booking-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.booking-card {
+    background: #151515;
+    border: 1px solid rgba(255, 215, 0, 0.15);
+    border-radius: 12px;
+    padding: 15px;
+    width: 250px;
+    transition: 0.2s;
+}
+
+.booking-card:hover {
+    transform: translateY(-5px);
+    border-color: gold;
+}
+
+/* STATUS */
+.status-pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-approved {
+    color: lightgreen;
+    font-weight: bold;
+}
+
+.status-paid {
+    color: gold;
+    font-weight: bold;
+}
+
+/* BACK LINK */
+.back-link {
+    color: gold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
